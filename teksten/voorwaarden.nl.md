@@ -1,10 +1,10 @@
 ---
 titel: Algemene voorwaarden
-versie: 01-12-2026
-bijgewerkt: 2026-12-01
+versie: 02-12-2026
+bijgewerkt: 2026-12-02
 taal: nl
 doc: voorwaarden
-bron: https://www.trodoway.be/terms (overgenomen op 2026-12-01; art. 4.5 aangepast op 2026-12-01, akkoord Daniël)
+bron: https://www.trodoway.be/terms (overgenomen op 2026-12-01; art. 4.5 aangepast op 2026-12-01; art. 3.1, 3.4, 4.1, 4.3 en 4.6 aangepast op 2026-12-02 (eerst aanvraag, betalen na bevestiging), akkoord Daniël)
 ---
 
 Fijn dat je bij ons komt kamperen! In deze voorwaarden staan de afspraken over je reservering: boeken, betalen, annuleren en wie waarvoor verantwoordelijk is. De praktische afspraken op de camping (rust, vuur, honden, afval, …) staan in ons **[FAQ & reglement](https://www.trodoway.be/faq)**. Samen vormen ze de overeenkomst tussen jou en ons.
@@ -32,10 +32,10 @@ In deze voorwaarden noemen we Tro Do Way BV, handelend onder de naam Camping Tro
 
 ## 3. Reservering en bevestiging
 
-1. Je reserveert via de boekingsmodule op [www.trodoway.be](https://www.trodoway.be/). Die werkt met ons reserveringssysteem camping.care.
+1. Je vraagt een reservering aan via de boekingsmodule op [www.trodoway.be](https://www.trodoway.be/). Die werkt met ons reserveringssysteem camping.care.
 2. De persoon die reserveert moet minstens 18 jaar zijn en verblijft zelf mee. Jongeren onder 18 jaar verblijven alleen onder begeleiding van een volwassene.
 3. Geef bij je reservering de juiste gegevens door: aantal personen, kampeermiddel en de lengte ervan, en of je een hond meebrengt (en hoeveel). Met verkeerde gegevens kunnen we je misschien geen passende plek geven.
-4. Na je betaling stuurt ons reserveringssysteem automatisch een bevestigingsmail. Je reservering is definitief zodra je die bevestiging hebt ontvangen. Kijk ze na en laat ons meteen weten als er iets niet klopt.
+4. Een reservering is altijd eerst een aanvraag: je betaalt dan nog niets. We bekijken je aanvraag en bevestigen ze per e-mail. Kunnen we ze niet aanvaarden, dan laten we je dat weten. Pas na onze bevestiging betaal je (zie artikel 4, lid 3). Je reservering is definitief zodra we je betaling hebben ontvangen (betaal je in twee delen: zodra we de eerste helft hebben ontvangen). Kijk de bevestiging na en laat ons meteen weten als er iets niet klopt.
 5. De dag voor aankomst krijg je van ons nog een mail met belangrijke info voor je verblijf.
 6. Een optie (een plek voorlopig vasthouden zonder te boeken) is niet mogelijk.
 7. Kom je met meerdere plekken samen? Maak per plek een reservering en zet in de notitie bij wie je in de buurt wil staan. Zijn jullie samen met meer dan 6 volwassenen, neem dan vooraf contact op: groepen ontvangen we alleen op aanvraag.
@@ -44,12 +44,12 @@ In deze voorwaarden noemen we Tro Do Way BV, handelend onder de naam Camping Tro
 
 ## 4. Prijzen en betaling
 
-1. Onze prijzen hangen af van seizoen, vakantieperiode, plek en aantal personen. Je vindt ze op [www.trodoway.be](https://www.trodoway.be/). Voor je reservering geldt de totaalprijs die je in het boekingsoverzicht ziet vlak voor je betaalt.
+1. Onze prijzen hangen af van seizoen, vakantieperiode, plek en aantal personen. Je vindt ze op [www.trodoway.be](https://www.trodoway.be/). Voor je reservering geldt de totaalprijs die je in het boekingsoverzicht ziet als je je aanvraag verstuurt.
 2. In die totaalprijs zitten alle kosten van je reservering: btw, toeristenbelasting en de extra's die je kiest (bv. een hond). Er komen geen verborgen of aparte heffingen bij.
-3. Je betaalt het volledige bedrag bij het boeken, via de beveiligde betaalpagina van camping.care.
+3. Je betaalt pas nadat we je aanvraag hebben bevestigd, via de beveiligde betaalpagina van camping.care. Is het totaalbedrag € 300 of minder, dan betaal je het in één keer na de bevestiging. Is het hoger dan € 300, dan betaal je de helft binnen 3 dagen na de bevestiging en de andere helft uiterlijk een maand vóór aankomst.
 4. Sommige dingen betaal je ter plaatse en staan niet in de reserveringsprijs, zoals douchemuntjes, de wasmachine en droger, brandhout, het huren van een verloopstekker of verlengkabel, later uitchecken, brood en de gastropub. De actuele prijzen staan in het reglement of hangen uit op de camping. Ter plaatse betaal je met Bancontact, een betaalkaart (ook contactloos) of cash.
 5. Stroom: per plek is een verbruik van 3 kWh per nacht inbegrepen, opgeteld over je hele verblijf (bij 4 nachten dus 12 kWh). Verbruik je in totaal meer, dan kunnen we dat aanrekenen volgens het tarief op [www.trodoway.be](https://www.trodoway.be/); dat factureren we apart.
-6. Borg: voor een kampeerplek vragen we geen borg. Voor een verblijf in een Tente Légendaire betaal je bij het boeken een borg van € 100. Je krijgt die terug bij het uitchecken, nadat we de tent hebben gecontroleerd. Bij schade of ontbrekende spullen mogen we (een deel van) de borg inhouden.
+6. Borg: voor een kampeerplek vragen we geen borg. Voor een verblijf in een Tente Légendaire betaal je samen met je reservering een borg van € 100. Je krijgt die terug bij het uitchecken, nadat we de tent hebben gecontroleerd. Bij schade of ontbrekende spullen mogen we (een deel van) de borg inhouden.
 
 ## 5. Annuleren of wijzigen door de gast
 
