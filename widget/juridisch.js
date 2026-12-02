@@ -18,7 +18,7 @@
       fout: 'Deze tekst kan nu even niet geladen worden.', ruw: 'Lees hem als tekstbestand', mail: 'of mail naar',
       vert: 'Deze tekst is nog niet vertaald. Hieronder lees je de Nederlandse versie.', top: 'Naar boven' },
     fr: { inhoud: 'Sommaire', bijg: 'Dernière mise à jour', versie: 'Version', print: 'Imprimer / pdf', laad: 'Chargement du texte…',
-      fout: 'Ce texte ne peut pas être chargé pour le moment.', ruw: 'Lire la version texte', mail: 'ou écrivez à',
+      fout: 'Ce texte ne peut pas être chargé pour le moment.', ruw: 'Lire la version texte', mail: 'ou écris à',
       vert: 'Ce texte n’est pas encore traduit. Voici la version néerlandaise.', top: 'Haut de page' },
     en: { inhoud: 'Contents', bijg: 'Last updated', versie: 'Version', print: 'Print / pdf', laad: 'Loading…',
       fout: 'This text cannot be loaded right now.', ruw: 'Read the plain-text version', mail: 'or email',
