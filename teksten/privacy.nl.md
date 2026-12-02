@@ -48,6 +48,7 @@ De wet (AVG/GDPR) zegt dat we voor elke verwerking een geldige reden ("grondslag
 - **Gegevens:** naam, e-mailadres, telefoonnummer, datum, aantal personen en eventuele opmerkingen (bv. allergieën als je die zelf doorgeeft).
 - **Waarvoor:** je tafel reserveren. Afmelden kan kosteloos tot 12:00 op de dag zelf; bij een no-show rekenen we de prijs van het diner aan.
 - **Grondslag:** uitvoering van de overeenkomst. Geef je zelf informatie over allergieën of een dieet door, dan gebruiken we die alleen om voor je te koken bij dat diner, met jouw uitdrukkelijke toestemming, en bewaren we ze niet langer dan nodig.
+- **Hoe:** je reservering komt in ons eigen reserveringssysteem, dat draait bij Cloudflare met opslag in de Europese Unie. De bevestiging, de herinnering en de afmeldlink krijg je per e-mail via Brevo. Wij krijgen van elke reservering een korte melding in onze mailbox (Google Workspace); daarin staan ook je dieetwensen of allergieën, zodat we die met de keuken kunnen bespreken. In het reserveringssysteem worden dieetwensen en allergieën 2 dagen na het diner automatisch gewist.
 
 ### e. Onze website
 
@@ -96,11 +97,12 @@ We verkopen je gegevens nooit. We werken wel met een aantal dienstverleners ("ve
 | --- | --- |
 | **camping.care** | reserveringssysteem en boekingsmodule, automatische mails rond je verblijf, betaalpagina |
 | **Stripe** (via camping.care) | online betalingen |
-| **Odoo** (Odoo SA, België) | onze website, contactformulier, tafelreserveringen, facturatie en boekhouding |
+| **Odoo** (Odoo SA, België) | onze website, contactformulier, facturatie en boekhouding |
 | **Google** (Google Workspace / Gmail) | e-mail |
 | **WhatsApp** (Meta) | berichten met gasten die ons via WhatsApp contacteren |
 | **Anthropic** (Claude) | AI-hulp bij het voorbereiden van antwoorden en bij onze administratie, en de FAQ-assistent op onze website |
-| **Cloudflare** | de server van onze FAQ-assistent (stuurt je vraag door naar Anthropic en houdt de anonieme log en de limiet bij) |
+| **Cloudflare** | de server van onze FAQ-assistent (stuurt je vraag door naar Anthropic en houdt de anonieme log en de limiet bij) en van ons reserveringssysteem voor het diner (opslag in de EU) |
+| **Brevo** (Frankrijk) | het versturen van de e-mails over je dinerreservering (bevestiging, herinnering, annulering) |
 | **GitHub** (Microsoft) | hosting (GitHub Pages) van de plattegrond en boekingsmodule, de FAQ en onze juridische teksten |
 | Ons boekhoudkantoor | boekhouding en aangiftes |
 
@@ -110,7 +112,7 @@ We verkopen je gegevens nooit. We werken wel met een aantal dienstverleners ("ve
 
 Daarnaast geven we gegevens door aan overheden als de wet dat verplicht (bv. de belastingdienst). Camerabeelden delen we alleen met de politie of een verzekeraar, als bewijs bij een incident (zie punt 2g).
 
-**Buiten de Europese Unie.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare en GitHub (Microsoft) zijn Amerikaanse bedrijven of maken deel uit van Amerikaanse groepen. Je gegevens kunnen daardoor ook in de Verenigde Staten verwerkt worden. Dat gebeurt alleen met de wettelijke waarborgen, zoals het EU-VS-gegevensprivacykader (Data Privacy Framework) of de standaardcontractbepalingen van de Europese Commissie. Camping.care en Odoo bewaren je gegevens binnen de Europese Unie. De postcodediensten PDOK en geo.api.gouv.fr zijn diensten van de Nederlandse en Franse overheid; Zippopotam.us kan je postcode buiten de Europese Unie verwerken.
+**Buiten de Europese Unie.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare en GitHub (Microsoft) zijn Amerikaanse bedrijven of maken deel uit van Amerikaanse groepen. Je gegevens kunnen daardoor ook in de Verenigde Staten verwerkt worden. Dat gebeurt alleen met de wettelijke waarborgen, zoals het EU-VS-gegevensprivacykader (Data Privacy Framework) of de standaardcontractbepalingen van de Europese Commissie. Camping.care, Odoo en Brevo bewaren je gegevens binnen de Europese Unie; ons reserveringssysteem voor het diner bij Cloudflare ook. De postcodediensten PDOK en geo.api.gouv.fr zijn diensten van de Nederlandse en Franse overheid; Zippopotam.us kan je postcode buiten de Europese Unie verwerken.
 
 Gebruik je zelf WhatsApp om ons te contacteren, dan gelden daarvoor ook de voorwaarden en het privacybeleid van WhatsApp.
 
@@ -124,7 +126,8 @@ We bewaren je gegevens niet langer dan nodig:
 | Reserveringsgegevens (niet-boekhoudkundig) | 3 jaar na je laatste verblijf |
 | Mails, WhatsApp-berichten en formulieren | 2 jaar na het laatste contact; gaat het over een boeking, dan 3 jaar na je laatste verblijf; horen ze bij de boekhouding, dan 10 jaar |
 | Tafelreserveringen gastropub | 1 jaar |
-| Allergieën en dieetwensen | alleen voor het diner waarvoor je ze doorgeeft |
+| Dinerreservering | 1 jaar na het diner, daarna automatisch gewist |
+| Allergieën en dieetwensen | in het reserveringssysteem tot 2 dagen na het diner; in de interne melding in onze mailbox zolang we die e-mail bewaren |
 | Camerabeelden | 7 dagen (langer alleen als bewijs bij een incident) |
 | Nummerplaatcamera aan de slagboom | maximaal 1 maand (langer alleen als bewijs bij een incident) |
 | Nieuwsbrief | tot je je afmeldt |

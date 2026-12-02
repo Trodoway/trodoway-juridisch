@@ -48,6 +48,7 @@ The law (GDPR) says we need a valid reason (a "legal basis") for every processin
 - **Data:** name, email address, phone number, date, number of people and any comments (e.g. allergies, if you tell us about them yourself).
 - **Purpose:** reserving your table. Cancelling is free until 12:00 on the day itself; in the event of a no-show we charge the price of the dinner.
 - **Legal basis:** performance of the contract. If you give us information about allergies or a diet yourself, we only use it to cook for you at that dinner, with your explicit consent, and we do not keep it longer than necessary.
+- **How:** your reservation goes into our own reservation system, which runs at Cloudflare with storage in the European Union. You receive the confirmation, the reminder and the cancellation link by email via Brevo. For each reservation we receive a short notification in our mailbox (Google Workspace); it also contains your dietary wishes or allergies, so we can discuss them in the kitchen. In the reservation system, dietary wishes and allergies are deleted automatically 2 days after the dinner.
 
 ### e. Our website
 
@@ -96,11 +97,12 @@ We never sell your data. We do work with a number of service providers ("process
 | --- | --- |
 | **camping.care** | booking system and booking module, automatic emails about your stay, payment page |
 | **Stripe** (via camping.care) | online payments |
-| **Odoo** (Odoo SA, Belgium) | our website, contact form, table reservations, invoicing and accounting |
+| **Odoo** (Odoo SA, Belgium) | our website, contact form, invoicing and accounting |
 | **Google** (Google Workspace / Gmail) | email |
 | **WhatsApp** (Meta) | messages with guests who contact us via WhatsApp |
 | **Anthropic** (Claude) | AI help in preparing replies and with our administration, and the FAQ assistant on our website |
-| **Cloudflare** | the server of our FAQ assistant (forwards your question to Anthropic and keeps the anonymous log and the limit) |
+| **Cloudflare** | the server of our FAQ assistant (forwards your question to Anthropic and keeps the anonymous log and the limit) and of our dinner reservation system (storage in the EU) |
+| **Brevo** (France) | sending the emails about your dinner reservation (confirmation, reminder, cancellation) |
 | **GitHub** (Microsoft) | hosting (GitHub Pages) of the site map and booking module, the FAQ and our legal texts |
 | Our accounting firm | accounting and tax returns |
 
@@ -110,7 +112,7 @@ We never sell your data. We do work with a number of service providers ("process
 
 In addition, we pass on data to authorities when the law requires it (e.g. the tax authorities). We only share camera footage with the police or an insurer, as evidence of an incident (see point 2g).
 
-**Outside the European Union.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare and GitHub (Microsoft) are American companies or part of American groups. Your data may therefore also be processed in the United States. This only happens with the legal safeguards in place, such as the EU-US Data Privacy Framework or the standard contractual clauses of the European Commission. Camping.care and Odoo store your data within the European Union. The postcode services PDOK and geo.api.gouv.fr are services of the Dutch and French governments; Zippopotam.us may process your postcode outside the European Union.
+**Outside the European Union.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare and GitHub (Microsoft) are American companies or part of American groups. Your data may therefore also be processed in the United States. This only happens with the legal safeguards in place, such as the EU-US Data Privacy Framework or the standard contractual clauses of the European Commission. Camping.care, Odoo and Brevo store your data within the European Union, as does our dinner reservation system at Cloudflare. The postcode services PDOK and geo.api.gouv.fr are services of the Dutch and French governments; Zippopotam.us may process your postcode outside the European Union.
 
 If you use WhatsApp yourself to contact us, the terms and privacy policy of WhatsApp also apply.
 
@@ -124,7 +126,8 @@ We do not keep your data longer than necessary:
 | Booking data (non-accounting) | 3 years after your last stay |
 | Emails, WhatsApp messages and forms | 2 years after the last contact; if they concern a booking, 3 years after your last stay; if they are part of the accounts, 10 years |
 | Gastropub table reservations | 1 year |
-| Allergies and dietary requirements | only for the dinner for which you give them |
+| Dinner reservation | 1 year after the dinner, then deleted automatically |
+| Allergies and dietary requirements | in the reservation system until 2 days after the dinner; in the internal notification in our mailbox for as long as we keep that email |
 | Camera footage | 7 days (longer only as evidence of an incident) |
 | Number plate camera at the barrier | a maximum of 1 month (longer only as evidence of an incident) |
 | Newsletter | until you unsubscribe |

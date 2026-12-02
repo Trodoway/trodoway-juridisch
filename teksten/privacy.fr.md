@@ -48,6 +48,7 @@ La loi (RGPD) dit que nous avons besoin d'une raison valable (une «base légale
 - **Données:** nom, adresse e-mail, numéro de téléphone, date, nombre de personnes et remarques éventuelles (p. ex. des allergies, si tu nous les communiques toi-même).
 - **Pourquoi:** réserver ta table. L'annulation est gratuite jusqu'à 12h00 le jour même; en cas de non-présentation (no-show), nous facturons le prix du dîner.
 - **Base légale:** exécution du contrat. Si tu nous communiques toi-même des informations sur des allergies ou un régime, nous les utilisons uniquement pour cuisiner pour toi lors de ce dîner, avec ton consentement explicite, et nous ne les conservons pas plus longtemps que nécessaire.
+- **Comment:** ta réservation est enregistrée dans notre propre système de réservation, hébergé chez Cloudflare avec stockage dans l'Union européenne. Tu reçois la confirmation, le rappel et le lien d'annulation par e-mail via Brevo. Nous recevons pour chaque réservation un bref avis dans notre boîte mail (Google Workspace); il contient aussi tes souhaits alimentaires ou allergies, pour que nous puissions en parler en cuisine. Dans le système de réservation, les souhaits alimentaires et allergies sont effacés automatiquement 2 jours après le dîner.
 
 ### e. Notre site web
 
@@ -96,11 +97,12 @@ Nous ne vendons jamais tes données. Nous travaillons par contre avec quelques p
 | --- | --- |
 | **camping.care** | système et module de réservation, e-mails automatiques liés à ton séjour, page de paiement |
 | **Stripe** (via camping.care) | paiements en ligne |
-| **Odoo** (Odoo SA, Belgique) | notre site web, formulaire de contact, réservations de table, facturation et comptabilité |
+| **Odoo** (Odoo SA, Belgique) | notre site web, formulaire de contact, facturation et comptabilité |
 | **Google** (Google Workspace / Gmail) | e-mail |
 | **WhatsApp** (Meta) | messages avec les hôtes qui nous contactent via WhatsApp |
 | **Anthropic** (Claude) | aide IA pour préparer des réponses et pour notre administration, et l'assistant FAQ sur notre site |
-| **Cloudflare** | le serveur de notre assistant FAQ (transmet ta question à Anthropic et tient le journal anonyme et la limite) |
+| **Cloudflare** | le serveur de notre assistant FAQ (transmet ta question à Anthropic et tient le journal anonyme et la limite) et de notre système de réservation pour le dîner (stockage dans l'UE) |
+| **Brevo** (France) | l'envoi des e-mails concernant ta réservation pour le dîner (confirmation, rappel, annulation) |
 | **GitHub** (Microsoft) | hébergement (GitHub Pages) du plan et du module de réservation, de la FAQ et de nos textes juridiques |
 | Notre bureau comptable | comptabilité et déclarations |
 
@@ -110,7 +112,7 @@ Nous ne vendons jamais tes données. Nous travaillons par contre avec quelques p
 
 Par ailleurs, nous transmettons des données aux autorités lorsque la loi l'exige (p. ex. l'administration fiscale). Nous ne partageons les images des caméras qu'avec la police ou un assureur, comme preuve lors d'un incident (voir le point 2g).
 
-**En dehors de l'Union européenne.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare et GitHub (Microsoft) sont des entreprises américaines ou font partie de groupes américains. Tes données peuvent donc aussi être traitées aux États-Unis. Cela se fait uniquement avec les garanties légales, comme le cadre de protection des données UE-États-Unis (Data Privacy Framework) ou les clauses contractuelles types de la Commission européenne. Camping.care et Odoo conservent tes données au sein de l'Union européenne. Les services de codes postaux PDOK et geo.api.gouv.fr sont des services des gouvernements néerlandais et français; Zippopotam.us peut traiter ton code postal en dehors de l'Union européenne.
+**En dehors de l'Union européenne.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare et GitHub (Microsoft) sont des entreprises américaines ou font partie de groupes américains. Tes données peuvent donc aussi être traitées aux États-Unis. Cela se fait uniquement avec les garanties légales, comme le cadre de protection des données UE-États-Unis (Data Privacy Framework) ou les clauses contractuelles types de la Commission européenne. Camping.care, Odoo et Brevo conservent tes données au sein de l'Union européenne, tout comme notre système de réservation pour le dîner chez Cloudflare. Les services de codes postaux PDOK et geo.api.gouv.fr sont des services des gouvernements néerlandais et français; Zippopotam.us peut traiter ton code postal en dehors de l'Union européenne.
 
 Si tu utilises toi-même WhatsApp pour nous contacter, les conditions et la politique de confidentialité de WhatsApp s'appliquent également.
 
@@ -124,7 +126,8 @@ Nous ne conservons pas tes données plus longtemps que nécessaire:
 | Données de réservation (non comptables) | 3 ans après ton dernier séjour |
 | E-mails, messages WhatsApp et formulaires | 2 ans après le dernier contact; s'ils concernent une réservation, 3 ans après ton dernier séjour; s'ils font partie de la comptabilité, 10 ans |
 | Réservations de table au gastropub | 1 an |
-| Allergies et souhaits alimentaires | uniquement pour le dîner pour lequel tu les communiques |
+| Réservation pour le dîner | 1 an après le dîner, puis effacée automatiquement |
+| Allergies et souhaits alimentaires | dans le système de réservation jusqu'à 2 jours après le dîner; dans l'avis interne dans notre boîte mail tant que nous conservons cet e-mail |
 | Images des caméras | 7 jours (plus longtemps uniquement comme preuve lors d'un incident) |
 | Caméra de lecture de plaques à la barrière | 1 mois maximum (plus longtemps uniquement comme preuve lors d'un incident) |
 | Newsletter | jusqu'à ta désinscription |
