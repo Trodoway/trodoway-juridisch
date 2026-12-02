@@ -1,7 +1,7 @@
 ---
 titel: Privacyverklaring
 ondertitel: Camping Tro Do Way
-bijgewerkt: 2026-12-01
+bijgewerkt: 2026-12-02
 taal: nl
 doc: privacy
 bron: https://www.trodoway.be/privacy (overgenomen op 2026-12-01; op 2026-12-01 aangevuld, akkoord Daniël) met GitHub Pages, FAQ-assistent en postcodediensten
@@ -48,7 +48,7 @@ De wet (AVG/GDPR) zegt dat we voor elke verwerking een geldige reden ("grondslag
 - **Gegevens:** naam, e-mailadres, telefoonnummer, datum, aantal personen en eventuele opmerkingen (bv. allergieën als je die zelf doorgeeft).
 - **Waarvoor:** je tafel reserveren. Afmelden kan kosteloos tot 12:00 op de dag zelf; bij een no-show rekenen we de prijs van het diner aan.
 - **Grondslag:** uitvoering van de overeenkomst. Geef je zelf informatie over allergieën of een dieet door, dan gebruiken we die alleen om voor je te koken bij dat diner, met jouw uitdrukkelijke toestemming, en bewaren we ze niet langer dan nodig.
-- **Hoe:** je reservering komt in ons eigen reserveringssysteem, dat draait bij Cloudflare met opslag in de Europese Unie. De bevestiging, de herinnering en de afmeldlink krijg je per e-mail via Brevo. Wij krijgen van elke reservering een korte melding in onze mailbox (Google Workspace); daarin staan ook je dieetwensen of allergieën, zodat we die met de keuken kunnen bespreken. In het reserveringssysteem worden dieetwensen en allergieën 2 dagen na het diner automatisch gewist.
+- **Hoe:** je reservering komt in ons eigen reserveringssysteem, dat draait bij Cloudflare met opslag in de Europese Unie. De bevestiging, de herinnering en de afmeldlink krijg je per e-mail via Brevo. Brevo meet anoniem of die mails aankomen en geopend worden (met een onzichtbaar beeldje en doorverwijslinks), zonder dat aan jou te koppelen. Wij krijgen van elke reservering een korte melding in onze mailbox (Google Workspace); daarin staan ook je dieetwensen of allergieën, zodat we die met de keuken kunnen bespreken. In het reserveringssysteem worden dieetwensen en allergieën 2 dagen na het diner automatisch gewist.
 
 ### e. Onze website
 

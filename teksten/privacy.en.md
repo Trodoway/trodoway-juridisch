@@ -1,7 +1,7 @@
 ---
 titel: Privacy statement
 ondertitel: Camping Tro Do Way
-bijgewerkt: 2026-12-01
+bijgewerkt: 2026-12-02
 taal: en
 doc: privacy
 bron: translation of privacy.nl.md (version of 2026-12-01), aligned point by point with the Dutch text on 2026-12-02, approved by Daniël.
@@ -48,7 +48,7 @@ The law (GDPR) says we need a valid reason (a "legal basis") for every processin
 - **Data:** name, email address, phone number, date, number of people and any comments (e.g. allergies, if you tell us about them yourself).
 - **Purpose:** reserving your table. Cancelling is free until 12:00 on the day itself; in the event of a no-show we charge the price of the dinner.
 - **Legal basis:** performance of the contract. If you give us information about allergies or a diet yourself, we only use it to cook for you at that dinner, with your explicit consent, and we do not keep it longer than necessary.
-- **How:** your reservation goes into our own reservation system, which runs at Cloudflare with storage in the European Union. You receive the confirmation, the reminder and the cancellation link by email via Brevo. For each reservation we receive a short notification in our mailbox (Google Workspace); it also contains your dietary wishes or allergies, so we can discuss them in the kitchen. In the reservation system, dietary wishes and allergies are deleted automatically 2 days after the dinner.
+- **How:** your reservation goes into our own reservation system, which runs at Cloudflare with storage in the European Union. You receive the confirmation, the reminder and the cancellation link by email via Brevo. Brevo anonymously measures whether these emails arrive and are opened (using an invisible image and redirect links), without linking this to you. For each reservation we receive a short notification in our mailbox (Google Workspace); it also contains your dietary wishes or allergies, so we can discuss them in the kitchen. In the reservation system, dietary wishes and allergies are deleted automatically 2 days after the dinner.
 
 ### e. Our website
 

@@ -1,7 +1,7 @@
 ---
 titel: Déclaration de confidentialité
 ondertitel: Camping Tro Do Way
-bijgewerkt: 2026-12-01
+bijgewerkt: 2026-12-02
 taal: fr
 doc: privacy
 bron: traduction de privacy.nl.md (version du 2026-12-01), alignée point par point sur le texte néerlandais le 2026-12-02, accord Daniël.
@@ -48,7 +48,7 @@ La loi (RGPD) dit que nous avons besoin d'une raison valable (une «base légale
 - **Données:** nom, adresse e-mail, numéro de téléphone, date, nombre de personnes et remarques éventuelles (p. ex. des allergies, si tu nous les communiques toi-même).
 - **Pourquoi:** réserver ta table. L'annulation est gratuite jusqu'à 12h00 le jour même; en cas de non-présentation (no-show), nous facturons le prix du dîner.
 - **Base légale:** exécution du contrat. Si tu nous communiques toi-même des informations sur des allergies ou un régime, nous les utilisons uniquement pour cuisiner pour toi lors de ce dîner, avec ton consentement explicite, et nous ne les conservons pas plus longtemps que nécessaire.
-- **Comment:** ta réservation est enregistrée dans notre propre système de réservation, hébergé chez Cloudflare avec stockage dans l'Union européenne. Tu reçois la confirmation, le rappel et le lien d'annulation par e-mail via Brevo. Nous recevons pour chaque réservation un bref avis dans notre boîte mail (Google Workspace); il contient aussi tes souhaits alimentaires ou allergies, pour que nous puissions en parler en cuisine. Dans le système de réservation, les souhaits alimentaires et allergies sont effacés automatiquement 2 jours après le dîner.
+- **Comment:** ta réservation est enregistrée dans notre propre système de réservation, hébergé chez Cloudflare avec stockage dans l'Union européenne. Tu reçois la confirmation, le rappel et le lien d'annulation par e-mail via Brevo. Brevo mesure de façon anonyme si ces e-mails arrivent et sont ouverts (avec une petite image invisible et des liens de redirection), sans le relier à toi. Nous recevons pour chaque réservation un bref avis dans notre boîte mail (Google Workspace); il contient aussi tes souhaits alimentaires ou allergies, pour que nous puissions en parler en cuisine. Dans le système de réservation, les souhaits alimentaires et allergies sont effacés automatiquement 2 jours après le dîner.
 
 ### e. Notre site web
 
