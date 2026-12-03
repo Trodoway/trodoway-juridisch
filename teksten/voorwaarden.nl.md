@@ -1,7 +1,7 @@
 ---
 titel: Algemene voorwaarden
 versie: 02-12-2026
-bijgewerkt: 2026-12-02
+bijgewerkt: 2026-12-03
 taal: nl
 doc: voorwaarden
 bron: https://www.trodoway.be/terms (overgenomen op 2026-12-01; art. 4.5 aangepast op 2026-12-01; art. 3.1, 3.4, 4.1, 4.3 en 4.6 aangepast op 2026-12-02 (eerst aanvraag, betalen na bevestiging), akkoord Daniël)
@@ -106,7 +106,7 @@ In deze voorwaarden noemen we Tro Do Way BV, handelend onder de naam Camping Tro
 ## 11. Privacy
 
 1. Voor je reservering gebruiken we de gegevens die je ons geeft (naam, contactgegevens, verblijfsgegevens). We gebruiken ze om je reservering te verwerken, met je te communiceren over je verblijf en om aan onze wettelijke verplichtingen te voldoen. We verkopen ze nooit door.
-2. Reserveringen lopen via camping.care; reserveringen voor de gastropub via ons websiteformulier (Odoo).
+2. Reserveringen lopen via camping.care; reserveringen voor de gastropub via het reserveerblok op onze website (www.trodoway.be/etendrinken).
 3. Meer info en je rechten (inzage, verbetering, verwijdering) lees je in onze [privacyverklaring](https://www.trodoway.be/privacy). Vragen? Mail naar [info@trodoway.be](mailto:info@trodoway.be). Ben je niet tevreden over hoe we met je gegevens omgaan, dan kun je terecht bij de Gegevensbeschermingsautoriteit ([www.gegevensbeschermingsautoriteit.be](http://www.gegevensbeschermingsautoriteit.be/)).
 
 ## 12. Klachten en geschillen

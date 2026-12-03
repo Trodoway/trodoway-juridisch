@@ -1,7 +1,7 @@
 ---
 titel: Terms and conditions
 versie: 02-12-2026
-bijgewerkt: 2026-12-02
+bijgewerkt: 2026-12-03
 taal: en
 doc: voorwaarden
 bron: translation of voorwaarden.nl.md (version 02-12-2026), aligned article by article with the Dutch text on 2026-12-02, approved by Daniël
@@ -106,7 +106,7 @@ In these terms we call Tro Do Way BV, trading as Camping Tro Do Way, "we" or "th
 ## 11. Privacy
 
 1. For your booking we use the details you give us (name, contact details, stay details). We use them to process your booking, to communicate with you about your stay and to meet our legal obligations. We never sell them.
-2. Bookings run through camping.care; gastropub reservations through the form on our website (Odoo).
+2. Bookings run through camping.care; gastropub reservations through the booking block on our website (www.trodoway.be/en/etendrinken).
 3. More information and your rights (access, correction, deletion) can be found in our [privacy statement](https://www.trodoway.be/en/privacy). Questions? Email [info@trodoway.be](mailto:info@trodoway.be). If you are not satisfied with how we handle your data, you can contact the Belgian Data Protection Authority ([www.dataprotectionauthority.be](https://www.dataprotectionauthority.be/)).
 
 ## 12. Complaints and disputes

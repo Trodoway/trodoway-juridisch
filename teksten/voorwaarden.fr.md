@@ -1,7 +1,7 @@
 ---
 titel: Conditions générales
 versie: 02-12-2026
-bijgewerkt: 2026-12-02
+bijgewerkt: 2026-12-03
 taal: fr
 doc: voorwaarden
 bron: traduction de voorwaarden.nl.md (version 02-12-2026), alignée article par article sur le texte néerlandais le 2026-12-02, accord Daniël
@@ -106,7 +106,7 @@ Dans ces conditions, nous appelons Tro Do Way SRL, agissant sous le nom de Campi
 ## 11. Vie privée
 
 1. Pour ta réservation, nous utilisons les données que tu nous donnes (nom, coordonnées, données de séjour). Nous les utilisons pour traiter ta réservation, communiquer avec toi au sujet de ton séjour et respecter nos obligations légales. Nous ne les vendons jamais.
-2. Les réservations passent par camping.care; les réservations pour le gastropub par le formulaire de notre site (Odoo).
+2. Les réservations passent par camping.care; les réservations pour le gastropub par le module de réservation de notre site (www.trodoway.be/fr/etendrinken).
 3. Plus d'infos et tes droits (accès, rectification, suppression) dans notre [déclaration de confidentialité](https://www.trodoway.be/fr/privacy). Des questions? Écris à [info@trodoway.be](mailto:info@trodoway.be). Si tu n'es pas satisfait de la manière dont nous traitons tes données, tu peux t'adresser à l'Autorité de protection des données ([www.autoriteprotectiondonnees.be](https://www.autoriteprotectiondonnees.be/)).
 
 ## 12. Plaintes et litiges
