@@ -105,7 +105,7 @@ Pour protéger la tranquillité et la sécurité de nos hôtes, de notre équipe
 
 ### k. Liste d'attente
 
-Si aucun emplacement n'est libre, tu peux t'inscrire sur notre liste d'attente. Nous conservons alors ton adresse e-mail, ta langue, tes dates, le nombre de personnes et ton équipement de camping avec ses dimensions. Nous utilisons ces données uniquement pour te prévenir qu'un emplacement se libère, avec ton consentement. Tu peux te désinscrire à tout moment avec le lien présent dans chaque e-mail; nous effaçons alors ton inscription immédiatement. Sinon, nous l'effaçons au plus tard 7 jours après la fin de ton tour ou après ta date d'arrivée. Si tu réserves un emplacement, les règles des réservations s'appliquent. Notre service d'e-mail Brevo envoie les messages et en conserve un journal d'envoi.
+Si aucun emplacement n'est libre, tu peux t'inscrire sur notre liste d'attente. Nous conservons alors ton adresse e-mail, ta langue, tes dates, le nombre de personnes et ton équipement de camping avec ses dimensions. Nous utilisons ces données uniquement pour te prévenir qu'un emplacement se libère, avec ton consentement. Tu peux te désinscrire à tout moment avec le lien présent dans chaque e-mail; nous effaçons alors ton inscription immédiatement. Sinon, nous l'effaçons au plus tard 7 jours après la fin de ton tour ou après ta date d'arrivée. Si tu réserves un emplacement, les règles des réservations s'appliquent. Notre service d'e-mail Brevo envoie les messages et en conserve un journal d'envoi, qui est automatiquement effacé après 12 mois.
 
 ## 3. Avec qui partageons-nous tes données?
 
@@ -145,6 +145,7 @@ Nous ne conservons pas tes données plus longtemps que nécessaire:
 | Données de réservation (non comptables) | 3 ans après ton dernier séjour |
 | Sauvegarde interne des réservations (OneDrive) | état quotidien 30 jours, export complet hebdomadaire 8 semaines, journal mensuel 13 mois |
 | Journal des tentatives de connexion à Mes séjours (avec adresse IP) | 90 jours |
+| Journal d'envoi de nos e-mails chez Brevo | 12 mois, puis effacé automatiquement |
 | E-mails, messages WhatsApp et formulaires | 2 ans après le dernier contact; s'ils concernent une réservation, 3 ans après ton dernier séjour; s'ils font partie de la comptabilité, 10 ans |
 | Réservations de table au gastropub | 1 an |
 | Réservation pour le dîner | 1 an après le dîner, puis effacée automatiquement |

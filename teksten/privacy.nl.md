@@ -105,7 +105,7 @@ Om de rust en veiligheid van onze gasten, onze medewerkers en de camping te besc
 
 ### k. Reservelijst
 
-Is er geen plek vrij, dan kun je je op onze reservelijst zetten. We bewaren dan je e-mailadres, je taal, je data, het aantal personen en je kampeermiddel met de afmetingen. We gebruiken die gegevens alleen om je te laten weten dat er een plek vrijkomt, met jouw toestemming. Je kunt je altijd uitschrijven met de link in elke mail; we wissen je inschrijving dan meteen. Anders wissen we ze uiterlijk 7 dagen nadat je beurt of je aankomstdatum voorbij is. Boek je een plek, dan gelden de regels voor reserveringen. Onze maildienst Brevo verstuurt de berichten en bewaart daarvan een verzendlogboek.
+Is er geen plek vrij, dan kun je je op onze reservelijst zetten. We bewaren dan je e-mailadres, je taal, je data, het aantal personen en je kampeermiddel met de afmetingen. We gebruiken die gegevens alleen om je te laten weten dat er een plek vrijkomt, met jouw toestemming. Je kunt je altijd uitschrijven met de link in elke mail; we wissen je inschrijving dan meteen. Anders wissen we ze uiterlijk 7 dagen nadat je beurt of je aankomstdatum voorbij is. Boek je een plek, dan gelden de regels voor reserveringen. Onze maildienst Brevo verstuurt de berichten en bewaart daarvan een verzendlogboek, dat na 12 maanden automatisch gewist wordt.
 
 ## 3. Met wie delen we je gegevens?
 
@@ -145,6 +145,7 @@ We bewaren je gegevens niet langer dan nodig:
 | Reserveringsgegevens (niet-boekhoudkundig) | 3 jaar na je laatste verblijf |
 | Interne back-up van de reserveringen (OneDrive) | dagelijkse stand 30 dagen, wekelijkse volledige export 8 weken, maandelijks logboek 13 maanden |
 | Logboek van inlogpogingen voor Mijn verblijven (met IP-adres) | 90 dagen |
+| Verzendlogboek van onze mails bij Brevo | 12 maanden, daarna automatisch gewist |
 | Mails, WhatsApp-berichten en formulieren | 2 jaar na het laatste contact; gaat het over een boeking, dan 3 jaar na je laatste verblijf; horen ze bij de boekhouding, dan 10 jaar |
 | Tafelreserveringen gastropub | 1 jaar |
 | Dinerreservering | 1 jaar na het diner, daarna automatisch gewist |

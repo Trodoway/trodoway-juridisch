@@ -105,7 +105,7 @@ To protect the peace and safety of our guests, our team and the campsite, we kee
 
 ### k. Waiting list
 
-If no pitch is available, you can put yourself on our waiting list. We then keep your email address, your language, your dates, the number of people and your camping equipment with its dimensions. We only use this data to let you know that a pitch has become available, with your consent. You can always unsubscribe with the link in every email; we then delete your registration immediately. Otherwise we delete it no later than 7 days after your turn or your arrival date has passed. If you book a pitch, the rules for bookings apply. Our email service Brevo sends the messages and keeps a delivery log of them.
+If no pitch is available, you can put yourself on our waiting list. We then keep your email address, your language, your dates, the number of people and your camping equipment with its dimensions. We only use this data to let you know that a pitch has become available, with your consent. You can always unsubscribe with the link in every email; we then delete your registration immediately. Otherwise we delete it no later than 7 days after your turn or your arrival date has passed. If you book a pitch, the rules for bookings apply. Our email service Brevo sends the messages and keeps a delivery log of them, which is automatically deleted after 12 months.
 
 ## 3. Who do we share your data with?
 
@@ -145,6 +145,7 @@ We do not keep your data longer than necessary:
 | Booking data (non-accounting) | 3 years after your last stay |
 | Internal backup of the bookings (OneDrive) | daily snapshot 30 days, weekly full export 8 weeks, monthly log 13 months |
 | Log of login attempts for My stays (with IP address) | 90 days |
+| Delivery log of our emails at Brevo | 12 months, then automatically deleted |
 | Emails, WhatsApp messages and forms | 2 years after the last contact; if they concern a booking, 3 years after your last stay; if they are part of the accounts, 10 years |
 | Gastropub table reservations | 1 year |
 | Dinner reservation | 1 year after the dinner, then deleted automatically |

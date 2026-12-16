@@ -105,7 +105,7 @@ Um die Ruhe und Sicherheit unserer Gäste, unserer Mitarbeitenden und des Campin
 
 ### k. Warteliste
 
-Ist kein Platz frei, können Sie sich in unsere Warteliste eintragen. Wir speichern dann Ihre E-Mail-Adresse, Ihre Sprache, Ihre Daten, die Anzahl der Personen und Ihr Campingfahrzeug bzw. Zelt mit den Maßen. Wir verwenden diese Daten nur, um Sie zu benachrichtigen, wenn ein Platz frei wird, mit Ihrer Einwilligung. Sie können sich jederzeit über den Link in jeder E-Mail abmelden; wir löschen Ihre Eintragung dann sofort. Andernfalls löschen wir sie spätestens 7 Tage, nachdem Sie an der Reihe waren oder Ihr Anreisedatum vorbei ist. Buchen Sie einen Platz, gelten die Regeln für Buchungen. Unser E-Mail-Dienst Brevo verschickt die Nachrichten und führt darüber ein Versandprotokoll.
+Ist kein Platz frei, können Sie sich in unsere Warteliste eintragen. Wir speichern dann Ihre E-Mail-Adresse, Ihre Sprache, Ihre Daten, die Anzahl der Personen und Ihr Campingfahrzeug bzw. Zelt mit den Maßen. Wir verwenden diese Daten nur, um Sie zu benachrichtigen, wenn ein Platz frei wird, mit Ihrer Einwilligung. Sie können sich jederzeit über den Link in jeder E-Mail abmelden; wir löschen Ihre Eintragung dann sofort. Andernfalls löschen wir sie spätestens 7 Tage, nachdem Sie an der Reihe waren oder Ihr Anreisedatum vorbei ist. Buchen Sie einen Platz, gelten die Regeln für Buchungen. Unser E-Mail-Dienst Brevo verschickt die Nachrichten und führt darüber ein Versandprotokoll, das nach 12 Monaten automatisch gelöscht wird.
 
 ## 3. An wen geben wir Ihre Daten weiter?
 
@@ -145,6 +145,7 @@ Wir speichern Ihre Daten nicht länger als nötig:
 | Buchungsdaten (nicht buchhaltungsrelevant) | 3 Jahre nach Ihrem letzten Aufenthalt |
 | Interne Sicherung der Buchungen (OneDrive) | täglicher Stand 30 Tage, wöchentlicher vollständiger Export 8 Wochen, monatliches Protokoll 13 Monate |
 | Protokoll der Anmeldeversuche für Meine Aufenthalte (mit IP-Adresse) | 90 Tage |
+| Versandprotokoll unserer E-Mails bei Brevo | 12 Monate, danach automatisch gelöscht |
 | E-Mails, WhatsApp-Nachrichten und Formulare | 2 Jahre nach dem letzten Kontakt; geht es um eine Buchung, 3 Jahre nach Ihrem letzten Aufenthalt; gehören sie zur Buchhaltung, 10 Jahre |
 | Tischreservierungen Gastropub | 1 Jahr |
 | Reservierung für das Abendessen | 1 Jahr nach dem Abendessen, danach automatisch gelöscht |
