@@ -80,6 +80,7 @@ The law (GDPR) says we need a valid reason (a "legal basis") for every processin
 
 We use an AI assistant (Claude by Anthropic) to prepare replies to messages and for our administration. The assistant does not send anything itself and does not make decisions: every reply is checked by us.
 
+- **Emails to guests about a booking:** in our booking system we can ask the AI assistant to suggest an email to you, for example to ask how long your caravan is. For this, Claude only receives our short instruction, the language of the email, the type of pitch, your arrival and departure dates and the number of people. Your name, email address, phone number, address, number plate and amounts are not sent to the assistant. We check the text, adjust it where needed and send it ourselves.
 - **Legal basis:** our legitimate interest in answering questions quickly and correctly and running our administration efficiently.
 
 ### i. The FAQ assistant on our website

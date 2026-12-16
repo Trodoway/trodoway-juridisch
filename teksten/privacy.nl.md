@@ -80,6 +80,7 @@ De wet (AVG/GDPR) zegt dat we voor elke verwerking een geldige reden ("grondslag
 
 We gebruiken een AI-assistent (Claude van Anthropic) om antwoorden op berichten voor te bereiden en bij onze administratie. De assistent verstuurt niets zelf en neemt geen beslissingen: elk antwoord wordt door ons nagelezen.
 
+- **Mails aan gasten over een reservering:** in ons reserveringssysteem kunnen we de AI-assistent een mail aan jou laten voorstellen, bijvoorbeeld om de lengte van je caravan na te vragen. Daarvoor krijgt Claude alleen onze korte opdracht, de taal van de mail, de soort plek, je aankomst- en vertrekdatum en het aantal personen. Je naam, e-mailadres, telefoonnummer, adres, kenteken en bedragen gaan niet naar de assistent. Wij lezen de tekst na, passen hem aan waar nodig en versturen hem zelf.
 - **Grondslag:** ons gerechtvaardigd belang om vragen snel en correct te beantwoorden en onze administratie efficiënt te voeren.
 
 ### i. De vraagbaak (FAQ-assistent) op onze website

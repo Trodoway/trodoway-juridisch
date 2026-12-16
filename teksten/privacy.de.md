@@ -80,6 +80,7 @@ Das Gesetz (DSGVO) verlangt für jede Verarbeitung einen gültigen Grund (eine �
 
 Wir nutzen einen KI-Assistenten (Claude von Anthropic), um Antworten auf Nachrichten vorzubereiten und für unsere Verwaltung. Der Assistent verschickt nichts selbst und trifft keine Entscheidungen: Jede Antwort wird von uns gegengelesen.
 
+- **E-Mails an Gäste zu einer Buchung:** In unserem Buchungssystem können wir den KI-Assistenten eine E-Mail an Sie vorschlagen lassen, zum Beispiel um nach der Länge Ihres Wohnwagens zu fragen. Dafür erhält Claude nur unseren kurzen Auftrag, die Sprache der E-Mail, die Art des Stellplatzes, Ihr An- und Abreisedatum und die Anzahl der Personen. Ihr Name, Ihre E-Mail-Adresse, Telefonnummer, Anschrift, Ihr Kennzeichen und Beträge gehen nicht an den Assistenten. Wir lesen den Text gegen, passen ihn bei Bedarf an und versenden ihn selbst.
 - **Rechtsgrundlage:** unser berechtigtes Interesse, Fragen schnell und korrekt zu beantworten und unsere Verwaltung effizient zu führen.
 
 ### i. Die Fragenhilfe (FAQ-Assistent) auf unserer Website

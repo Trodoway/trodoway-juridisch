@@ -80,6 +80,7 @@ La loi (RGPD) dit que nous avons besoin d'une raison valable (une «base légale
 
 Nous utilisons un assistant IA (Claude d'Anthropic) pour préparer des réponses aux messages et pour notre administration. L'assistant n'envoie rien lui-même et ne prend aucune décision: chaque réponse est relue par nous.
 
+- **E-mails au sujet de ta réservation:** dans notre système de réservation, nous pouvons demander à l'assistant IA de proposer un e-mail pour toi, par exemple pour te demander la longueur de ta caravane. Pour cela, Claude reçoit uniquement notre courte consigne, la langue de l'e-mail, le type d'emplacement, tes dates d'arrivée et de départ et le nombre de personnes. Ton nom, ton adresse e-mail, ton numéro de téléphone, ton adresse, ta plaque d'immatriculation et les montants ne sont pas transmis à l'assistant. Nous relisons le texte, l'adaptons si nécessaire et l'envoyons nous-mêmes.
 - **Base légale:** notre intérêt légitime à répondre aux questions rapidement et correctement et à gérer notre administration efficacement.
 
 ### i. L'assistant FAQ sur notre site web
