@@ -1,10 +1,10 @@
 ---
 titel: Déclaration de confidentialité
 ondertitel: Camping Tro Do Way
-bijgewerkt: 2026-12-02
+bijgewerkt: 2026-12-16
 taal: fr
 doc: privacy
-bron: traduction de privacy.nl.md (version du 2026-12-01), alignée point par point sur le texte néerlandais le 2026-12-02, accord Daniël.
+bron: trodoway-juridisch privacy (j6), aangepast voor de nieuwe website (Cloudflare Pages, eigen meting) op 2026-12-03 - CONCEPT
 ---
 
 Chez nous, tu viens te ressourcer dans la nature. Pour organiser ton séjour, nous avons tout de même besoin de quelques données. Tu lis ici, en langage simple, de quelles données il s'agit, ce que nous en faisons, avec qui nous les partageons et quels sont tes droits. Les accords liés à ta réservation figurent dans nos [conditions générales](https://www.trodoway.be/fr/terms), les règles pratiques sur le camping dans notre [FAQ & règlement](https://www.trodoway.be/fr/faq). Des questions? Écris-nous à [info@trodoway.be](mailto:info@trodoway.be).
@@ -24,12 +24,15 @@ Pour toute question sur la vie privée, tu peux t'adresser à Daniël et Sabine 
 
 La loi (RGPD) dit que nous avons besoin d'une raison valable (une «base légale») pour chaque traitement. Tu trouves ci-dessous, pour chaque finalité, les données que nous utilisons et la base légale.
 
-### a. Ta réservation au camping ou dans une cabane
+### a. Ta réservation au camping
 
 - **Données:** nom, adresse, adresse e-mail, numéro de téléphone, dates d'arrivée et de départ, nombre de personnes, ton matériel de camping (tente, caravane, camping-car …), la plaque d'immatriculation de ton véhicule, si tu viens avec un chien, et tes données de paiement.
 - **Pourquoi:** enregistrer ta réservation, préparer ton séjour, t'envoyer des infos pratiques la veille de ton arrivée, traiter le paiement et établir ta facture. Nous utilisons ta plaque d'immatriculation pour te donner accès via la barrière (une caméra y lit automatiquement la plaque, voir le point g) et pour savoir quels véhicules ont leur place sur le terrain, par exemple si une voiture est mal garée.
 - **Base légale:** exécution du contrat (ta réservation). Sans ces données, nous ne pouvons pas accepter ta réservation.
-- **Comment:** tu réserves directement chez nous: via le module de réservation de notre site, par e-mail, par téléphone ou par WhatsApp. Nous ne travaillons pas avec des plateformes de réservation externes. Les réservations arrivent dans le système de réservation de camping.care. En ligne, tu paies sur la page de paiement sécurisée de camping.care; le paiement lui-même est traité par Stripe. Nous ne voyons pas tes données de carte complètes.
+- **Comment:** tu réserves directement chez nous: via le module de réservation de notre site, par e-mail, par téléphone ou par WhatsApp. Nous ne travaillons pas avec des plateformes de réservation externes. Ta réservation arrive dans notre propre système de réservation, hébergé chez Cloudflare avec stockage dans l'Union européenne. Les e-mails concernant ta réservation (confirmation, demande de paiement, rappels, infos avant ton arrivée) te sont envoyés via Brevo. Brevo mesure de façon anonyme si ces e-mails arrivent et sont ouverts (avec une petite image invisible et des liens de redirection), sans le relier à toi. En ligne, tu paies par Bancontact, iDEAL ou Wero sur la page de paiement sécurisée de Stripe; nous ne voyons pas tes données bancaires ou de carte complètes. Si tu paies par virement, nous voyons le nom et le numéro de compte du payeur sur notre extrait de compte. Les réservations antérieures à décembre 2026 ont été faites dans le système de réservation de camping.care; nous avons repris ces données dans notre propre système.
+- **Origine de ta réservation:** si tu réserves via notre site (aussi une table à la gastropub), nous enregistrons par quel chemin tu es arrivé chez nous: le type de source (p. ex. Google, une newsletter ou en direct), le site qui t'a envoyé et un éventuel code de campagne dans le lien, la première page que tu as consultée, la langue du site et le pays (déduit de ton adresse IP au moment de la réservation; nous ne conservons pas l'adresse IP elle-même). Tu peux aussi indiquer toi-même comment tu nous as trouvés; ce n'est pas obligatoire. Nous ne conservons pas le code de clic de Google Ads, seulement le fait que tu es venu via une annonce. Nous l'utilisons uniquement pour compter quels canaux apportent des réservations et ne le partageons avec personne. Base légale: notre intérêt légitime à utiliser notre publicité et notre visibilité de façon sensée. Ces données sont conservées et supprimées avec ta réservation.
+- **Mes séjours:** sur www.trodoway.be/mijn, tu peux consulter tes réservations, payer, demander une modification ou annuler. Tu te connectes avec un lien que nous envoyons à ton adresse e-mail: il est valable 15 minutes et ne fonctionne qu'une seule fois. Nous ne conservons qu'un code chiffré (hash) de ce lien, pas le lien lui-même. Pour éviter les abus, nous tenons un journal des tentatives de connexion, avec l'heure et ton adresse IP. Après la connexion, ton navigateur retient pendant 30 jours que tu es connecté (voir le point 5), jusqu'à ce que tu te déconnectes.
+- **Sauvegarde interne:** pour ne pas perdre ta réservation en cas de panne, nous conservons une sauvegarde interne des réservations dans notre propre OneDrive (Microsoft). Seuls Daniël et Sabine y ont accès et nous ne la partageons avec personne. Nous conservons l'état quotidien 30 jours, l'export complet hebdomadaire 8 semaines et le journal mensuel 13 mois; ensuite, ils sont effacés automatiquement.
 
 ### b. Factures et comptabilité
 
@@ -54,7 +57,7 @@ La loi (RGPD) dit que nous avons besoin d'une raison valable (une «base légale
 
 - **Données:** des données techniques comme ton adresse IP, ton navigateur et les pages que tu consultes, ainsi que ton choix de langue et de cookies.
 - **Pourquoi:** faire fonctionner et sécuriser le site, tenir des statistiques de visite et, si tu l'acceptes, mesurer nos publicités (voir le point 5).
-- **Base légale:** intérêt légitime (un site qui fonctionne, sécurisé, et des statistiques anonymes sans cookies). Pour Google Analytics, Google Ads et les contenus Instagram et YouTube intégrés, nous demandons d'abord ton consentement via la bannière cookies.
+- **Base légale:** intérêt légitime (un site qui fonctionne, sécurisé, et des statistiques anonymes sans cookies). Pour Google Ads, nous demandons d'abord ton consentement via la bannière cookies. Nous n'utilisons pas Google Analytics.
 - **Éléments via GitHub Pages:** le plan, le module de réservation, la foire aux questions (FAQ) et les textes de nos conditions, de notre déclaration de confidentialité et de notre politique en matière de cookies sont chargés par ton navigateur depuis GitHub Pages (trodoway.github.io), un service de GitHub (Microsoft). Techniquement, GitHub voit alors ton adresse IP et les données de ton navigateur, comme tout serveur web. Nous ne recevons de GitHub aucune donnée te concernant.
 - **Code postal dans le formulaire de réservation:** si tu indiques ton code postal (et, pour les Pays-Bas, ton numéro de maison) dans le formulaire de réservation, ton navigateur recherche automatiquement la rue ou la commune correspondante, pour que tu aies moins à taper. Seuls le code postal et éventuellement le numéro de maison sont envoyés pour cela à un service public de codes postaux: PDOK (gouvernement néerlandais, api.pdok.nl), Zippopotam.us (api.zippopotam.us) ou geo.api.gouv.fr (gouvernement français). Ton nom et tes autres données ne sont pas transmis. Base légale: notre intérêt légitime à disposer d'un formulaire de réservation rapide et sans erreurs.
 
@@ -89,30 +92,46 @@ Sur notre site se trouve une bulle de chat dans laquelle tu peux faire une reche
 - **Pouces:** si tu donnes un pouce levé ou baissé, nous comptons uniquement le total par question, sans données te concernant.
 - **Base légale:** notre intérêt légitime à répondre rapidement aux questions de nos (futurs) hôtes et à améliorer notre FAQ.
 
+### j. Personnes que nous n'accueillons plus
+
+Pour protéger la tranquillité et la sécurité de nos hôtes, de notre équipe et du camping, nous tenons une liste interne limitée de personnes que nous n'accueillons plus après un incident grave. Par exemple: des dégâts non remboursés, un séjour non payé, ou un comportement dérangeant ou dangereux répété après un avertissement.
+
+- **Quelles données:** nom, adresse e-mail, numéro de téléphone, plaque d'immatriculation, la date et une description courte et factuelle de ce qui s'est passé.
+- **Base légale:** notre intérêt légitime (art. 6.1.f du RGPD): protéger nos hôtes, notre équipe et nos biens.
+- **Qui y a accès:** uniquement les exploitants du camping. La liste n'est pas partagée avec d'autres campings, plateformes ou tiers.
+- **Durée:** aussi longtemps que nécessaire, avec un réexamen au plus tard après 5 ans. Les données qui ne sont plus nécessaires sont supprimées.
+- **Conséquence:** une réservation ou une demande d'une personne figurant sur la liste est examinée personnellement par nous et peut être refusée. Il n'y a pas de décision automatique.
+- **Tes droits:** tu peux demander si tu figures sur cette liste, consulter tes données, les faire corriger ou t'y opposer via info@trodoway.be. Si notre réponse ne te satisfait pas, tu peux introduire une plainte auprès de l'Autorité de protection des données (www.autoriteprotectiondonnees.be).
+
+### k. Liste d'attente
+
+Si aucun emplacement n'est libre, tu peux t'inscrire sur notre liste d'attente. Nous conservons alors ton adresse e-mail, ta langue, tes dates, le nombre de personnes et ton équipement de camping avec ses dimensions. Nous utilisons ces données uniquement pour te prévenir qu'un emplacement se libère, avec ton consentement. Tu peux te désinscrire à tout moment avec le lien présent dans chaque e-mail; nous effaçons alors ton inscription immédiatement. Sinon, nous l'effaçons au plus tard 7 jours après la fin de ton tour ou après ta date d'arrivée. Si tu réserves un emplacement, les règles des réservations s'appliquent. Notre service d'e-mail Brevo envoie les messages et en conserve un journal d'envoi.
+
 ## 3. Avec qui partageons-nous tes données?
 
 Nous ne vendons jamais tes données. Nous travaillons par contre avec quelques prestataires («sous-traitants») qui traitent des données pour nous, uniquement sur nos instructions:
 
 | Prestataire | Pour quoi |
 | --- | --- |
-| **camping.care** | système et module de réservation, e-mails automatiques liés à ton séjour, page de paiement |
-| **Stripe** (via camping.care) | paiements en ligne |
-| **Odoo** (Odoo SA, Belgique) | notre site web, formulaire de contact, facturation et comptabilité |
+| **Stripe** (Stripe Payments Europe, Irlande) | paiements en ligne (Bancontact, iDEAL, Wero) et remboursements |
+| **Odoo** (Odoo SA, Belgique) | facturation, comptabilité et notre portail client (factures et liens de paiement) |
 | **Google** (Google Workspace / Gmail) | e-mail |
 | **WhatsApp** (Meta) | messages avec les hôtes qui nous contactent via WhatsApp |
 | **Anthropic** (Claude) | aide IA pour préparer des réponses et pour notre administration, et l'assistant FAQ sur notre site |
-| **Cloudflare** | le serveur de notre assistant FAQ (transmet ta question à Anthropic et tient le journal anonyme et la limite) et de notre système de réservation pour le dîner (stockage dans l'UE) |
-| **Brevo** (France) | l'envoi des e-mails concernant ta réservation pour le dîner (confirmation, rappel, annulation) |
+| **Cloudflare** | hébergement de notre site et nos propres statistiques de visite sans cookies, le serveur de notre assistant FAQ (transmet ta question à Anthropic et tient le journal anonyme et la limite) et de nos systèmes de réservation pour le camping (avec Mes séjours) et pour le dîner (stockage dans l'UE) |
+| **Brevo** (France) | l'envoi des e-mails concernant ta réservation au camping (confirmation, demandes de paiement, rappels, infos avant ton arrivée, liens de connexion pour Mes séjours) et ta réservation pour le dîner (confirmation, rappel, annulation), et les messages de la liste d'attente |
 | **GitHub** (Microsoft) | hébergement (GitHub Pages) du plan et du module de réservation, de la FAQ et de nos textes juridiques |
+| **OneDrive** (Microsoft) | stockage de notre sauvegarde interne des réservations (voir le point 2a) |
+| **camping.care** | notre ancien système de réservation (jusqu'en décembre 2026); des données de réservations plus anciennes y restent jusqu'à la fin de notre contrat |
 | Notre bureau comptable | comptabilité et déclarations |
 
-**Google Analytics et Google Ads.** Si tu donnes ton consentement via la bannière cookies, Google reçoit des données sur ta visite de notre site (voir le point 5). Google peut aussi utiliser ces données à ses propres fins, selon sa propre politique de confidentialité.
+**Google Ads.** Si tu donnes ton consentement via la bannière cookies, Google reçoit des données sur ta visite de notre site (voir le point 5). Google peut aussi utiliser ces données à ses propres fins, selon sa propre politique de confidentialité.
 
 **Services de codes postaux.** Pour compléter automatiquement ton adresse dans le formulaire de réservation, ton navigateur envoie uniquement ton code postal (et éventuellement ton numéro de maison) à PDOK, Zippopotam.us ou geo.api.gouv.fr (voir le point 2e). Ce sont des services publics, pas des sous-traitants agissant sur nos instructions.
 
 Par ailleurs, nous transmettons des données aux autorités lorsque la loi l'exige (p. ex. l'administration fiscale). Nous ne partageons les images des caméras qu'avec la police ou un assureur, comme preuve lors d'un incident (voir le point 2g).
 
-**En dehors de l'Union européenne.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare et GitHub (Microsoft) sont des entreprises américaines ou font partie de groupes américains. Tes données peuvent donc aussi être traitées aux États-Unis. Cela se fait uniquement avec les garanties légales, comme le cadre de protection des données UE-États-Unis (Data Privacy Framework) ou les clauses contractuelles types de la Commission européenne. Camping.care, Odoo et Brevo conservent tes données au sein de l'Union européenne, tout comme notre système de réservation pour le dîner chez Cloudflare. Les services de codes postaux PDOK et geo.api.gouv.fr sont des services des gouvernements néerlandais et français; Zippopotam.us peut traiter ton code postal en dehors de l'Union européenne.
+**En dehors de l'Union européenne.** Google, Meta (WhatsApp), Stripe, Anthropic, Cloudflare et Microsoft (GitHub, OneDrive) sont des entreprises américaines ou font partie de groupes américains. Tes données peuvent donc aussi être traitées aux États-Unis. Cela se fait uniquement avec les garanties légales, comme le cadre de protection des données UE-États-Unis (Data Privacy Framework) ou les clauses contractuelles types de la Commission européenne. Odoo, Brevo et camping.care conservent tes données au sein de l'Union européenne, tout comme nos systèmes de réservation pour le camping et le dîner chez Cloudflare. Les services de codes postaux PDOK et geo.api.gouv.fr sont des services des gouvernements néerlandais et français; Zippopotam.us peut traiter ton code postal en dehors de l'Union européenne.
 
 Si tu utilises toi-même WhatsApp pour nous contacter, les conditions et la politique de confidentialité de WhatsApp s'appliquent également.
 
@@ -124,10 +143,13 @@ Nous ne conservons pas tes données plus longtemps que nécessaire:
 | --- | --- |
 | Factures et pièces comptables | 10 ans, comme le demande la loi |
 | Données de réservation (non comptables) | 3 ans après ton dernier séjour |
+| Sauvegarde interne des réservations (OneDrive) | état quotidien 30 jours, export complet hebdomadaire 8 semaines, journal mensuel 13 mois |
+| Journal des tentatives de connexion à Mes séjours (avec adresse IP) | 90 jours |
 | E-mails, messages WhatsApp et formulaires | 2 ans après le dernier contact; s'ils concernent une réservation, 3 ans après ton dernier séjour; s'ils font partie de la comptabilité, 10 ans |
 | Réservations de table au gastropub | 1 an |
 | Réservation pour le dîner | 1 an après le dîner, puis effacée automatiquement |
 | Allergies et souhaits alimentaires | dans le système de réservation jusqu'à 2 jours après le dîner; dans l'avis interne dans notre boîte mail tant que nous conservons cet e-mail |
+| Liste d'attente | jusqu'à ta désinscription (effacée immédiatement), sinon au plus tard 7 jours après la fin de ton tour ou après ta date d'arrivée |
 | Images des caméras | 7 jours (plus longtemps uniquement comme preuve lors d'un incident) |
 | Caméra de lecture de plaques à la barrière | 1 mois maximum (plus longtemps uniquement comme preuve lors d'un incident) |
 | Newsletter | jusqu'à ta désinscription |
@@ -138,11 +160,11 @@ Ensuite, nous les supprimons ou les anonymisons. Nous faisons le tri au moins un
 
 ## 5. Cookies et statistiques
 
-- **Cookies nécessaires.** Notre site (construit avec Odoo) utilise quelques cookies nécessaires à son fonctionnement: un cookie de session (session_id) et un cookie qui retient ton choix de langue (frontend_lang). Ton choix en matière de cookies est lui aussi conservé dans ton navigateur. Aucun consentement n'est nécessaire pour cela.
-- **Statistiques sans cookies.** Nous mesurons le nombre de visiteurs du site et les pages populaires avec Plausible Analytics. Plausible n'utilise pas de cookies, ne te suit pas sur d'autres sites et ne nous donne que des totaux, aucune donnée sur toi en tant que personne.
-- **Google Analytics et Google Ads, uniquement avec ton consentement.** Si tu acceptes les cookies dans la bannière cookies, nous utilisons aussi Google Analytics (pour voir comment les visiteurs utilisent le site) et Google Ads (pour mesurer si nos publicités fonctionnent). Google place pour cela des cookies (p. ex. _ga, _gcl_au) et reçoit des données sur ta visite. Sans ton consentement, ces services ne sont pas chargés.
-- **Contenus d'Instagram et de YouTube.** Sur certaines pages, nous montrons nos photos Instagram ou une vidéo. Elles ne sont chargées que si tu acceptes les cookies. Dans ce cas, Meta (Instagram) et Google (YouTube) peuvent placer des cookies et collecter des données sur ta visite selon leur propre politique de confidentialité.
-- **Module de réservation.** Lorsque tu consultes les disponibilités et les prix sur notre page de réservation, ton navigateur se connecte directement à camping.care et charge le sélecteur de dates via le réseau de jsDelivr. Le plan et le module de réservation eux-mêmes viennent de GitHub Pages, et quand tu remplis ton adresse, ton navigateur demande la rue ou la commune à un service de codes postaux (voir le point 2e). Techniquement, ces services voient alors ton adresse IP. Le module de réservation ne place pas de cookies.
+- **Stockage nécessaire.** Notre site ne place lui-même aucun cookie, sauf un si tu te connectes à Mes séjours: le cookie `tdwg` retient pendant 30 jours que tu es connecté (jusqu'à ce que tu te déconnectes). Sans ce cookie, tu ne peux pas utiliser Mes séjours. Pour le reste, seul ton choix en matière de cookies est conservé dans ton navigateur (localStorage, clé `tdw-consent`), et tant que ton onglet est ouvert, le navigateur retient par quel lien tu es arrivé et quelle page tu as consultée en premier (sessionStorage, `tdw-bron`), afin que nous puissions relier une demande de réservation à une source (p. ex. «Google» ou «newsletter»). Aucun consentement n'est nécessaire pour cela.
+- **Statistiques sans cookies.** Nous comptons nous-mêmes, sur notre propre site chez Cloudflare, le nombre de visiteurs: par jour, page, langue, pays et région (déduite de ton adresse IP au moment de la visite), type d'appareil et source (p. ex. Google ou une newsletter). Nous ne conservons que ces totaux: pas d'adresse IP, pas de cookies, pas de données de navigateur et rien qui permette de te reconnaître.
+- **Google Ads, uniquement avec ton consentement.** Si tu acceptes les cookies dans la bannière cookies, nous utilisons Google Ads pour mesurer si nos publicités fonctionnent. Google place pour cela un cookie (p. ex. _gcl_au) et reçoit des données sur ta visite. Si tu fais une demande de réservation, Google Ads reçoit aussi le montant total de ta demande, mais pas ton nom ni tes coordonnées. Sans ton consentement, Google Ads n'est pas chargé. Nous n'utilisons pas Google Analytics.
+- **Photos Instagram.** Les photos Instagram sur notre site sont des copies hébergées sur notre propre site. Rien n'est chargé depuis Instagram ou Meta, et Meta ne place pas de cookies. Ce n'est que si tu cliques sur une photo ou sur le lien vers notre compte Instagram que tu vas sur Instagram; c'est alors la politique de confidentialité de Meta qui s'applique.
+- **Module de réservation.** Lorsque tu consultes les disponibilités et les prix sur notre page de réservation, ton navigateur se connecte à notre propre système de réservation sur www.trodoway.be (chez Cloudflare) et charge le sélecteur de dates via le réseau de jsDelivr. Le plan et le module de réservation eux-mêmes viennent de GitHub Pages, et quand tu remplis ton adresse, ton navigateur demande la rue ou la commune à un service de codes postaux (voir le point 2e). Techniquement, ces services voient alors ton adresse IP. Le module de réservation ne place pas de cookies. Le paiement en ligne se fait sur la page de paiement de Stripe; les cookies et la politique de confidentialité de Stripe s'y appliquent aussi.
 - **FAQ et bulle de chat.** La FAQ et la bulle de chat viennent de GitHub Pages et n'utilisent pas de cookies. Si tu poses une question à l'assistant, seul le texte de la question est envoyé à Cloudflare et à Anthropic (voir le point 2i).
 - **Retirer ton consentement.** Tu peux retirer ton consentement à tout moment: efface les cookies et les données de site de [www.trodoway.be](http://www.trodoway.be/) dans ton navigateur. La bannière cookies réapparaît alors et tu peux faire un nouveau choix. Tu trouves plus de détails dans notre [politique en matière de cookies](https://www.trodoway.be/fr/cookie-policy).
 
